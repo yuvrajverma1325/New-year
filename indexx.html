@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#180d2e">
+<title>Happy New Year 2027 | Anshi & Zoi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#ff9bd5;--lav:#c9a6ff;--ink:#180d2e;--glass:rgba(255,255,255,.085)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:radial-gradient(ellipse at 15% 10%,#55235f 0,transparent 35%),radial-gradient(ellipse at 85% 35%,#3c246e 0,transparent 38%),linear-gradient(145deg,#10091f,#21113b 55%,#351744);color:#fff;min-height:100vh;overflow-x:hidden}
+#stars,#confetti{position:fixed;inset:0;pointer-events:none;z-index:0}
+#stars{background-image:radial-gradient(#fff 1px,transparent 1.5px),radial-gradient(#ffbde9 1px,transparent 1.5px);background-size:65px 65px,103px 103px;background-position:0 0,30px 40px;opacity:.42;animation:twinkle 5s ease-in-out infinite alternate}
+@keyframes twinkle{to{opacity:.85}}
+main{position:relative;z-index:1;width:min(920px,92%);margin:auto;padding:34px 0 55px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:8px 2px 25px;color:#f4dafa;font-size:13px;letter-spacing:1px}
+.logo{font-family:'Dancing Script',cursive;font-size:25px;color:var(--pink)}
+.pill{border:1px solid #ffffff35;border-radius:30px;padding:8px 13px;background:#ffffff0c}
+.hero{text-align:center;padding:55px 12px 35px}
+.eyebrow{display:inline-block;border:1px solid #ffb8e755;background:#ffffff0c;padding:9px 17px;border-radius:30px;font-size:11px;letter-spacing:2.5px;color:#ffd2ed}
+h1{font-family:'Playfair Display',serif;font-size:clamp(39px,8vw,76px);line-height:1.12;margin:25px 0 8px;text-shadow:0 0 32px #f56bc966}
+h1 span{font-family:'Dancing Script',cursive;color:#ffb4df;font-size:1.12em}
+.year{font-size:clamp(66px,14vw,120px);font-weight:700;letter-spacing:5px;line-height:1.2;background:linear-gradient(90deg,#fff0fb,#ff9ed8,#c7a0ff);color:transparent;background-clip:text;-webkit-background-clip:text;filter:drop-shadow(0 0 22px #f77dd866)}
+.intro{max-width:590px;margin:15px auto 0;color:#eadcf6;line-height:1.9;font-size:15px}
+.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.btn{border:0;border-radius:40px;padding:14px 22px;font:600 14px 'DM Sans';cursor:pointer;color:#251333;background:linear-gradient(100deg,#ff8dcc,#c59aff);box-shadow:0 8px 28px #e56acb40;transition:.25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 32px #e56acb70}
+.btn.secondary{background:#ffffff10;color:#fff;border:1px solid #ffffff40;box-shadow:none}
+.section{margin:27px 0 0;padding:30px;border:1px solid #ffffff25;border-radius:27px;background:linear-gradient(145deg,#ffffff13,#ffffff06);backdrop-filter:blur(13px);box-shadow:0 15px 45px #08031438}
+.section-head{text-align:center;margin-bottom:23px}
+.kicker{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:#e5b6f8}
+h2{font:700 clamp(28px,5vw,39px) 'Playfair Display';margin:8px 0;color:#ffd0eb}
+.sub{font-size:14px;color:#e5d5ef;line-height:1.8}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.photo{position:relative;overflow:hidden;border-radius:18px;min-height:190px;border:1px solid #ffffff32;background:#2d1a43}
+.photo img{ width: 100%;height: 280px; object-fit: contain;display: block;background: #170b35; transition:transform .6s,filter .6s;filter:saturate(.85)}
+.photo:hover img{transform:scale(1.07);filter:saturate(1.15)}
+.photo:after{content:'';position:absolute;inset:45% 0 0;background:linear-gradient(transparent,#10091fbd);pointer-events:none}
+.caption{position:absolute;z-index:1;bottom:13px;left:14px;font-size:13px;font-weight:600;text-shadow:0 2px 8px #000}
+.note{text-align:center;color:#cbb9d9;font-size:11px;margin-top:16px}
+.message{text-align:center;max-width:700px;margin:auto;color:#f7eafa;font-size:15px;line-height:2.05}
+.message strong{color:#ffc2e5}
+.surprise{display:none;margin:23px auto 0;padding:22px;border-radius:19px;background:#ffb5e711;border:1px solid #ffb5e755;line-height:2;color:#ffe5f5;animation:rise .6s ease both}
+.surprise.show{display:block}
+@keyframes rise{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+.friend-row{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:23px}
+.friend{padding:20px;border-radius:18px;background:#ffffff0b;border:1px solid #ffffff22;text-align:center}
+.friend .emoji{font-size:30px}.friend h3{font:700 27px 'Dancing Script';color:#ffb9e3;margin:7px 0}.friend p{font-size:12px;color:#e6d6ee}
+footer{text-align:center;padding:35px 10px 5px;color:#cbb8dc;font-size:12px;line-height:2}
+.heart{position:fixed;bottom:-35px;z-index:0;pointer-events:none;animation:floatUp linear forwards;opacity:.8}
+@keyframes floatUp{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+@media(max-width:650px){main{width:91%;padding-top:20px}.hero{padding-top:45px}.section{padding:23px 16px;border-radius:22px}.gallery{grid-template-columns:repeat(2,1fr);gap:10px}.photo img{height:190px}.friend-row{gap:10px}.friend{padding:16px 8px}}
+@media(max-width:370px){.gallery{grid-template-columns:1fr}.photo img{height:230px}}
+</style>
+</head>
+<body>
+<div id="stars"></div><canvas id="confetti"></canvas>
+<main>
+<nav><div class="logo">Little Moments ✨</div><div class="pill">✦ NEW YEAR 2027 ✦</div></nav>
+<header class="hero">
+  <div class="eyebrow">A LITTLE CELEBRATION FOR YOU BOTH</div>
+  <h1>Happy New Year<br><span>Anshi & Zoi</span></h1>
+  <div class="year">2027</div>
+  <p class="intro">New year, fresh beginnings, endless laughter and a whole lot of beautiful memories. Here's a little surprise made just for two wonderful friends. 💗</p>
+  <div class="actions"><button class="btn" onclick="document.getElementById('memories').scrollIntoView({behavior:'smooth'})">Explore your surprise ↓</button><button class="btn secondary" onclick="launchConfetti()">Celebrate ✨</button></div>
+</header>
+<section class="section">
+  <div class="section-head"><div class="kicker">THE TWO STARS</div><h2>Made of laughter & memories</h2><p class="sub">Two lovely friends, one fresh year, countless stories waiting to happen.</p></div>
+  <div class="friend-row">
+    <div class="friend"><div class="emoji">🌷</div><h3>Anshi</h3><p>Keep smiling & keep shining</p></div>
+    <div class="friend"><div class="emoji">🦋</div><h3>Zoi</h3><p>Keep dreaming & blooming</p></div>
+  </div>
+</section>
+<section class="section" id="memories">
+  <div class="section-head"><div class="kicker">A LITTLE PHOTO CORNER</div><h2>Beautiful Moments 📸</h2><p class="sub">A few dreamy pictures to start the gallery. Your own photos can go here later!</p></div>
+  <div class="gallery">
+    <div class="photo"><img src="Photos/AY.jpg" alt="Pastel flowers"><div class="caption">Panda girl 💕🌸</div></div>
+    <div class="photo"><img src="Photos/YZ.jpg" alt="Party celebration"><div class="caption">Emoji girl 🎉</div></div>
+    <div class="photo"><img src="Photos/AZ.jpg" alt="Golden sunrise"><div class="caption">Dono Pagl💕 ☀️</div></div>
+    <div class="photo"><img src="Photos/AYZ.jpg" alt="Starry mountain night"><div class="caption">Best Trio💕✨</div></div>
+    <div class="photo"><img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?w=700&auto=format&fit=crop&q=85" alt="Pink sunset sky"><div class="caption">Happy New Year 2027💕</div></div>
+    <div class="photo"><img src="Photos/IMG_20261231_213721.jpg" alt="Colorful fireworks"><div class="caption">💕🎆</div></div>
+  </div>
+  
+</section>
+<section class="section">
+  <div class="section-head"><div class="kicker">A NOTE FROM THE HEART</div><h2>A wish for Anshi & Zoi 💌</h2></div>
+  <div class="message">
+    May 2027 bring both of you a thousand reasons to smile, courage to chase every dream, and happiness in even the smallest moments. May your days be filled with laughter, your plans turn into beautiful memories, and every new beginning bring something wonderful.<br><br>
+    Thank you for being the kind of friends who make ordinary moments feel special. Here's to silly conversations, unforgettable adventures, endless support and memories that we'll look back on with the biggest smiles.<br><br>
+    <strong>May you both shine brighter than ever this year. Stay happy, stay blessed, and never stop being wonderfully YOU! 💗</strong>
+  </div>
+  <div style="text-align:center"><button class="btn" onclick="openSurprise()">One last surprise 🎁</button></div>
+  <div class="surprise" id="surprise"><div style="font:700 30px 'Dancing Script';color:#ffb8df">A tiny reminder ✨</div>You both deserve a year full of peace, confidence, good people and beautiful opportunities. No matter what 2027 brings, keep supporting each other, keep laughing loudly, and keep collecting moments worth remembering. <br><strong>Happy New Year, Anshi & Zoi! 🥂💜</strong></div>
+</section>
+<footer>Made with lots of good wishes 💜<br><span style="font-family:'Dancing Script';font-size:23px;color:#ffb9df">From your friend</span><br>WELCOME, 2027 ✨</footer>
+</main>
+<script>
+function openSurprise(){document.getElementById('surprise').classList.add('show');launchConfetti();}
+function makeHeart(){const h=document.createElement('div');h.className='heart';h.textContent=['💗','✨','💕','🌸','💜'][Math.floor(Math.random()*5)];h.style.left=Math.random()*100+'vw';h.style.fontSize=(14+Math.random()*17)+'px';h.style.animationDuration=(6+Math.random()*5)+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),11500)}
+setInterval(makeHeart,750);
+const canvas=document.getElementById('confetti'),ctx=canvas.getContext('2d');let bits=[],raf;
+function resize(){canvas.width=innerWidth*devicePixelRatio;canvas.height=innerHeight*devicePixelRatio;ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0)}addEventListener('resize',resize);resize();
+function launchConfetti(){for(let i=0;i<150;i++)bits.push({x:innerWidth/2+(Math.random()-.5)*innerWidth*.8,y:innerHeight*.45+Math.random()*80,vx:(Math.random()-.5)*7,vy:-3-Math.random()*8,size:3+Math.random()*5,life:100+Math.random()*50,color:['#ff9bd5','#c9a6ff','#fff0a8','#ffffff'][Math.floor(Math.random()*4)]});if(!raf)animate()}
+function animate(){ctx.clearRect(0,0,innerWidth,innerHeight);bits=bits.filter(b=>b.life-->0&&b.y<innerHeight+20);for(const b of bits){b.x+=b.vx;b.y+=b.vy;b.vy+=.12;ctx.fillStyle=b.color;ctx.fillRect(b.x,b.y,b.size,b.size*1.5)}if(bits.length)raf=requestAnimationFrame(animate);else{cancelAnimationFrame(raf);raf=null;ctx.clearRect(0,0,innerWidth,innerHeight)}}
+setTimeout(launchConfetti,900);
+</script>
+</body>
+</html>
